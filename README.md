@@ -1,5 +1,7 @@
 # chasko-labs
 
+Contributor rules and the command list: [CONTRIBUTING.md](CONTRIBUTING.md).
+
 > multi-platform ai agent framework + aws infrastructure + rust retrievers + gpu inference pipelines
 
 ![framework](https://img.shields.io/badge/framework-heraldstack-purple?style=flat-square)
@@ -11,13 +13,13 @@
 
 the same agent personas port across commercial agent clis so no single vendor owns the stack
 
-| collective | cli runtime    | role                                                        |
-| ---------- | -------------- | ----------------------------------------------------------- |
-| shannon    | claude code    | primary — design, architecture, iac authoring              |
-| haunting   | kiro cli       | custom agents — kb creation, video-to-document pipelines    |
-| gander     | goose cli      | recipes — gpu inference jobs driven over ssh                |
-| ibeji      | gemini cli     | reserved slot                                               |
-| squad      | github copilot | reserved slot                                               |
+| collective | cli runtime    | role                                                     |
+| ---------- | -------------- | -------------------------------------------------------- |
+| shannon    | claude code    | primary — design, architecture, iac authoring            |
+| haunting   | kiro cli       | custom agents — kb creation, video-to-document pipelines |
+| gander     | goose cli      | recipes — gpu inference jobs driven over ssh             |
+| ibeji      | gemini cli     | reserved slot                                            |
+| squad      | github copilot | reserved slot                                            |
 
 core framework in [heraldstack-core](https://github.com/chasko-labs/heraldstack-core) — context-aware agent framework with memory, entity routing, narrative continuity
 
@@ -36,7 +38,7 @@ core framework in [heraldstack-core](https://github.com/chasko-labs/heraldstack-
 - [aws-cloudformation-best-practices](https://github.com/chasko-labs/aws-cloudformation-best-practices) — authoring rules the cfn pre-deploy validators do not catch, distilled from the field (ec2 sg ascii, sso permission set region parameterization, ssm put-parameter tag-overwrite conflict)
 - [jitsi-video-hosting](https://github.com/chasko-labs/jitsi-video-hosting) — on-demand jitsi meet on aws, scale-to-zero cost optimization
 - [mac-developer-environment-setup](https://github.com/chasko-labs/mac-developer-environment-setup) — developer environment for building aws-powered solutions on macos 15
-- [cognito-authentication](https://github.com/chasko-labs/cognito-authentication) — cognito + amplify auth patterns, following nader dabit's *full stack serverless*
+- [cognito-authentication](https://github.com/chasko-labs/cognito-authentication) — cognito + amplify auth patterns, following nader dabit's _full stack serverless_
 - [rgc3-cloudscape-design-system-website](https://github.com/chasko-labs/rgc3-cloudscape-design-system-website) — [clouddelnorte.org](https://clouddelnorte.org) user group website, built on the aws cloudscape design system
 
 ### rust + embeddings
